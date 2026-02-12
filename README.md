@@ -1,37 +1,106 @@
-<h1 align="center">🚀 Hi, I'm Yash Tiwari</h1>
+<h1 align="center">Yash Tiwari</h1>
 
 <p align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2000&pause=800&color=0EA5E9&center=true&vCenter=true&width=750&height=70&lines=Frontend+%26+Mobile+Engineer;React+%7C+React+Native+%7C+Next.js;Scalable+UI+Systems+Builder;Performance+Focused+Developer;Clean+%26+Production-Ready+Code"
-  />
+  Frontend & Mobile Software Engineer  
+  <br/>
+  React • React Native • Next.js • TypeScript
+</p>
+
+<p align="center">
+  Building scalable UI systems, production-grade mobile apps, and performance-focused web applications.
 </p>
 
 ---
 
-## 👨‍💻 About Me  
+## 👨‍💻 Professional Summary
 
-I’m a **Frontend & Mobile Software Engineer** with 3+ years of hands-on experience building real production applications.
+Software Engineer with 3+ years of hands-on experience building real-world, production applications across web and mobile platforms.
 
-I specialize in crafting **scalable UI architectures, mobile-first experiences, and maintainable full-stack systems** — not demos, but real-world, shipped products.
+I specialize in designing **scalable frontend architectures**, crafting **clean and reusable component systems**, and delivering **mobile-first, performance-optimized experiences**.
 
-### 💡 What I Focus On:
-- ⚡ Production-grade React & React Native apps  
-- 🧱 Reusable, DRY, scalable component systems  
-- 🎯 Performance-aware architecture  
-- 📱 Clean, app-store–quality UI/UX  
-- 🔐 Secure APIs with Node.js & MongoDB  
-- 🚀 Deployment-ready builds (AWS / Vercel / Hostinger)
+I don’t build demos — I build systems that ship.
 
 ---
 
-## 🔥 GitHub Overview  
+## 🚀 Core Expertise
+
+- Scalable React & Next.js applications  
+- Production-grade React Native (Expo) apps  
+- Reusable, DRY component architecture  
+- Performance-aware rendering & optimization  
+- Clean, modern UI/UX systems  
+- Secure REST API integration  
+- Modular folder structures for long-term maintainability  
+
+---
+
+## 🛠️ Technical Stack
+
+### Frontend & Mobile
+React • Next.js • React Native (Expo) • TypeScript • JavaScript  
+
+### UI & Design Systems
+Tailwind CSS • NativeWind • shadcn/ui • MUI  
+Ant Design • Gluestack UI • Bootstrap • React Bootstrap  
+
+### State Management
+Redux Toolkit • Zustand  
+
+### Backend & APIs
+Node.js • Express.js • MongoDB • REST APIs • Authentication  
+
+### Tools & Workflow
+Git • GitHub • VS Code • Postman • Figma  
+
+### Deployment
+AWS • Vercel • Hostinger  
+
+---
+
+## 📱 Production Applications
+
+### 🟢 Medlivurr – Ecommerce Medicine Delivery (Mobile)
+- Real-time order tracking  
+- Modular React Native architecture  
+- Optimized permission handling & runtime safety  
+- Clean, scalable UI components  
+
+### 🟢 Aayeu – Ecommerce Web Platform
+- Structured admin dashboard  
+- API-driven architecture  
+- Reusable design system components  
+- Scalable frontend structure  
+
+### 🟢 Lyrics Web App
+- Dynamic search-driven interface  
+- Optimized rendering performance  
+- Clean UI-first experience  
+
+### 🟢 Midin – Digital Card-Based Platform
+- Component-driven layout engine  
+- Structured UI architecture  
+- Maintainable design patterns  
+
+---
+
+## 🧩 Engineering Principles
+
+- Build reusable systems, not one-off components  
+- Keep architecture clean and scalable  
+- Performance is part of UX  
+- Write code that another engineer can extend easily  
+- Think long-term product, not short-term fixes  
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yash-kumar-tiwari&theme=react-dark&bg_color=000000&color=0EA5E9&line=22D3EE&point=38BDF8&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yash-kumar-tiwari&theme=react-dark&bg_color=0F172A&color=38BDF8&line=22D3EE&point=38BDF8&area=true&hide_border=true" />
 </p>
 
 <p align="center"> 
-  <img src="https://streak-stats.demolab.com?user=yash-kumar-tiwari&theme=highcontrast&background=0F172A&ring=0EA5E9&fire=38BDF8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff" /> 
+  <img src="https://streak-stats.demolab.com?user=yash-kumar-tiwari&theme=highcontrast&background=0F172A&ring=38BDF8&fire=22D3EE&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff" /> 
 </p>
 
 <p align="center">
@@ -41,61 +110,11 @@ I specialize in crafting **scalable UI architectures, mobile-first experiences, 
 
 ---
 
-## 🛠️ Tech Stack  
+## 🤝 Connect
 
-### 🚀 Frontend & Mobile
-React • React Native (Expo) • Next.js • TypeScript • JavaScript  
-Tailwind CSS • NativeWind • Component-Driven UI Systems  
-
-### 🧠 Backend
-Node.js • Express.js • MongoDB • REST APIs • Authentication  
-
-### ⚙️ Tools & Workflow
-Git • GitHub • VS Code • Postman • Figma  
-AWS • Vercel • Hostinger  
+LinkedIn: https://www.linkedin.com/in/yash-tiwari-410421218  
+Email: yashtiwari003@gmail.com  
 
 ---
 
-## 📱 Production Applications
-
-Here are some real-world applications I’ve built and worked on:
-
-### 🟢 Medlivurr Mobile App  
-Ecommerce medicine delivery application with real-time order tracking, authentication, modular architecture, and scalable UI components.
-
-### 🟢 Aayeu Ecommerce Web App  
-Modern shopping platform with clean UI system, admin dashboard, and API-driven architecture.
-
-### 🟢 Lyrics Web App  
-Dynamic lyrics exploration app with optimized UI rendering and search-based experience.
-
-### 🟢 Midin Web App  
-Digital card-based application with structured layout system and reusable UI components.
-
----
-
-## 🧩 Engineering Principles I Follow
-
-- Write clean, readable, maintainable code  
-- Build reusable components over quick fixes  
-- Prefer scalable folder structures  
-- Optimize before scaling  
-- Focus on UX clarity + performance balance  
-- Think long-term product, not short-term solution  
-
----
-
-## 🤝 Connect With Me  
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/yash-tiwari-410421218">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-  </a>
-  <a href="mailto:yashtiwari003@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
-  </a>
-</p>
-
----
-
-<h3 align="center">✨ Thanks for visiting my profile ✨</h3>
+<h3 align="center">Thanks for visiting my profile.</h3>
