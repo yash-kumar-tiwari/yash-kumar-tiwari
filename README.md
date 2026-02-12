@@ -1,36 +1,44 @@
 <h1 align="center">Yash Tiwari</h1>
 
 <p align="center">
-  Frontend & Mobile Software Engineer  
-  <br/>
-  React • React Native • Next.js • TypeScript
+  <b>Frontend & Mobile Software Engineer</b>
 </p>
 
 <p align="center">
-  Building scalable UI systems, production-grade mobile apps, and performance-focused web applications.
+  React • React Native • Next.js • TypeScript • Scalable UI Systems
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Production%20Applications-22D3EE?style=flat-square" />
+  <img src="https://img.shields.io/badge/Specialization-Frontend%20Architecture-38BDF8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mobile-React%20Native-0F172A?style=flat-square" />
 </p>
 
 ---
 
-## 👨‍💻 Professional Summary
+## 👨‍💻 Professional Overview
 
-Software Engineer with 3+ years of hands-on experience building real-world, production applications across web and mobile platforms.
+Software Engineer with 3+ years of hands-on experience delivering **production-grade web and mobile applications**.
 
-I specialize in designing **scalable frontend architectures**, crafting **clean and reusable component systems**, and delivering **mobile-first, performance-optimized experiences**.
+I specialize in building:
 
-I don’t build demos — I build systems that ship.
+- Scalable frontend architectures  
+- Reusable component-driven UI systems  
+- High-performance mobile applications  
+- Clean, maintainable full-stack solutions  
+
+I focus on systems that scale, code that lasts, and products that ship.
 
 ---
 
-## 🚀 Core Expertise
+## 🚀 What I Deliver
 
-- Scalable React & Next.js applications  
-- Production-grade React Native (Expo) apps  
-- Reusable, DRY component architecture  
-- Performance-aware rendering & optimization  
-- Clean, modern UI/UX systems  
-- Secure REST API integration  
-- Modular folder structures for long-term maintainability  
+✔ Architected and shipped complete ecommerce platforms (web & mobile)  
+✔ Built modular UI systems for dashboards & admin panels  
+✔ Implemented real-time order tracking in mobile applications  
+✔ Designed scalable folder structures for long-term maintainability  
+✔ Integrated secure REST APIs with performance-focused rendering  
 
 ---
 
@@ -39,7 +47,7 @@ I don’t build demos — I build systems that ship.
 ### Frontend & Mobile
 React • Next.js • React Native (Expo) • TypeScript • JavaScript  
 
-### UI & Design Systems
+### UI & Component Systems
 Tailwind CSS • NativeWind • shadcn/ui • MUI  
 Ant Design • Gluestack UI • Bootstrap • React Bootstrap  
 
@@ -49,47 +57,42 @@ Redux Toolkit • Zustand
 ### Backend & APIs
 Node.js • Express.js • MongoDB • REST APIs • Authentication  
 
-### Tools & Workflow
+### Dev Tools & Deployment
 Git • GitHub • VS Code • Postman • Figma  
-
-### Deployment
 AWS • Vercel • Hostinger  
 
 ---
 
 ## 📱 Production Applications
 
-### 🟢 Medlivurr – Ecommerce Medicine Delivery (Mobile)
-- Real-time order tracking  
+### 🟢 Medlivurr — Ecommerce Medicine Delivery (Mobile)
+- Real-time tracking with optimized map rendering  
+- Permission-safe file & media handling (Android 9–15 compatible)  
 - Modular React Native architecture  
-- Optimized permission handling & runtime safety  
-- Clean, scalable UI components  
+- Scalable, reusable UI components  
 
-### 🟢 Aayeu – Ecommerce Web Platform
+### 🟢 Aayeu — Ecommerce Web Platform
+- API-driven frontend architecture  
 - Structured admin dashboard  
-- API-driven architecture  
-- Reusable design system components  
-- Scalable frontend structure  
+- Design-consistent, reusable component system  
 
 ### 🟢 Lyrics Web App
-- Dynamic search-driven interface  
-- Optimized rendering performance  
-- Clean UI-first experience  
+- Dynamic search-first content rendering  
+- Optimized UI updates & state handling  
 
-### 🟢 Midin – Digital Card-Based Platform
+### 🟢 Midin — Digital Card-Based Platform
 - Component-driven layout engine  
-- Structured UI architecture  
-- Maintainable design patterns  
+- Clean structural architecture for future scaling  
 
 ---
 
-## 🧩 Engineering Principles
+## 🧠 Engineering Mindset
 
-- Build reusable systems, not one-off components  
-- Keep architecture clean and scalable  
-- Performance is part of UX  
-- Write code that another engineer can extend easily  
-- Think long-term product, not short-term fixes  
+- Build once, reuse everywhere  
+- Optimize before scaling  
+- Keep business logic predictable  
+- Design UI systems, not isolated screens  
+- Write code that other engineers can extend confidently  
 
 ---
 
@@ -112,9 +115,15 @@ AWS • Vercel • Hostinger
 
 ## 🤝 Connect
 
-LinkedIn: https://www.linkedin.com/in/yash-tiwari-410421218  
-Email: yashtiwari003@gmail.com  
+<p>
+  <a href="https://www.linkedin.com/in/yash-tiwari-410421218">
+    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:yashtiwari003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-<h3 align="center">Thanks for visiting my profile.</h3>
+<h3 align="center">Building scalable products. Shipping production systems.</h3>
